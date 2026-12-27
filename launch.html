@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Visit Check · TrialAtlas</title><link rel="stylesheet" href="style.css">
+<header><strong><span>✳</span> TrialAtlas</strong><small>FHIR R4 &nbsp; / &nbsp; Practice workspace</small><button id="exit">End session</button></header>
+<main><div class="top"><div><small>STUDY COORDINATOR &nbsp; / &nbsp; VITAL SIGNS</small><h1>Visit Check</h1></div><div id="mode"></div></div>
+<section id="intro"><h2>Check one weight before filing.</h2><p>Compare a study entry with the chart. Correct the draft and keep the reason for the change.</p>
+<button class="primary" id="sample">Try fictional visit →</button> <a href="https://launch.smarthealthit.org/" target="_blank" rel="noreferrer">Open SMART Launcher ↗</a>
+<details open><summary>Connect a practice chart</summary><p>In SMART Launcher, choose Provider EHR Launch and FHIR R4, with authorization enabled. Copy the launch address shown below into the launcher and choose a fictional patient with a dated weight in kilograms.</p><code id="url"></code></details></section>
+<section hidden id="visit"><small id="identity"></small><h2 id="patient"></h2>
+<label for="pick">Chart measurement · date and record</label><select id="pick"></select>
+<div class="grid"><article><small>CHART &nbsp; / &nbsp; READ ONLY</small><div id="chart"></div><p>Body weight · LOINC 29463-7</p></article>
+<article><label for="draft">STUDY DRAFT · KG</label><input type="number" min="0" step="any" id="draft" placeholder="Enter weight" autocomplete="off"><p id="status" role="status"></p></article></div>
+<div id="fix" hidden><label for="reason">Why does the draft need changing?</label><input id="reason" maxlength="160" autocomplete="off" placeholder="Example — Copied the wrong digit"><button id="save" class="primary" disabled>Use chart weight in draft</button></div>
+<div id="history" hidden><small>SESSION HISTORY</small><p id="log"></p></div></section>
+<section hidden id="message" role="alert"></section>
+<footer>Fictional records only &nbsp; · &nbsp; Chart stays unchanged &nbsp; · &nbsp; Draft clears on exit or measurement change</footer></main>
+<script src="vendor/fhir.js"></script><script src="app.js"></script></html>
