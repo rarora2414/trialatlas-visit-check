@@ -10,7 +10,11 @@ HL7 Break the Code · Fall 2026 · Classroom app v0.1
 4. After authorization, the browser returns to the [Visit Check entry page](https://rarora2414.github.io/trialatlas-visit-check/index.html). Check that it shows **SMART practice chart**, the selected fictional patient, a dated weight in kg and an empty draft marked **Missing**.
 5. Enter the displayed weight to check **Match**, then enter a different positive weight to see **Review**. Enter a reason, apply the chart weight to the draft, and check that the chart remains unchanged. Select another measurement to clear the draft and history. Select **End session** when finished.
 
+After End session, a new launch in the same browser tab asks you to choose **Start a new practice visit** before signing in again.
+
 Use the public SMART settings in Requirement 3 if the launcher asks for them. **Try fictional visit** is an offline rehearsal. The credential demonstration needs the SMART practice launch.
+
+The [demo source](https://github.com/rarora2414/trialatlas-visit-check/tree/4c7afec21f0b5ee9251770c82aa43569aff09007) is pinned to the filmed release. The later End session fix keeps browser history and late replies from reopening a closed visit.
 
 ## Requirement 1: Working app and clear purpose
 
